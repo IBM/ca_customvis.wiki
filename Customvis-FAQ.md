@@ -41,3 +41,17 @@ protected hitTest(_elem: Element | null )
 
 ## Does Customvis have support for Internet Explorer 11?
 Customvis-lib was compiled to support by all major browsers, including Microsoft Internet Explorer 11. However, if your custom visualization has other external dependencies, those dependencies might have incompatibilities with some browsers. Also be aware in that some APIs are not supported or work differently across different browsers. Always make sure you test your custom visualizations on all browsers that you want to support.
+
+## How can I include plain JS files instead of TypeScript?
+Use the following import statement in your `Main.ts` file:
+```
+import * as MyJSLib from "./MyJSLib"
+```
+Then create a JavaScript file `MyJSLib.js` in the `renderer` folder, next to your `Main.ts`. You can export functions from the JavaScript file, like this:
+```
+export function doSomething( _param1, _param2 )
+{
+    return _param1 + _param2;
+}
+```
+In Main.ts you can now call this function using `MyJSLib.doSomething( p1, p2 );`.

@@ -44,11 +44,11 @@ Customvis-lib was compiled to support by all major browsers, including Microsoft
 
 ## How can I include plain JS files instead of TypeScript?
 Use the following import statement in your `Main.ts` file:
-```
+```typescript
 import * as MyJSLib from "./MyJSLib"
 ```
 Then create a JavaScript file `MyJSLib.js` in the `renderer` folder, next to your `Main.ts`. You can export functions from the JavaScript file, like this:
-```
+```javascript
 export function doSomething( _param1, _param2 )
 {
     return _param1 + _param2;

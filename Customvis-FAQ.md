@@ -57,4 +57,4 @@ export function doSomething( _param1, _param2 )
 In Main.ts you can now call this function using `MyJSLib.doSomething( p1, p2 );`.
 
 ## Where can I find the command-line tools?
-The Cognos Analytics custom visualizations command-line tools can be downloaded from [CAserverroot]/bi/js/dashboard-analytics/lib/@waca/vida/sdk/customvis.tgz. Once downloaded, you can install the command-line tools using `npm install -g customvis.tgz` in the folder where you downloaded the file. More information can be found in [the documentation](https://www.ibm.com/support/knowledgecenter/en/SSEP7J_11.1.0/com.ibm.swg.ba.cognos.dg_custom_vis.doc/ca_customviz_tutstepbystep1.html).
+The Cognos Analytics custom visualizations command-line tools can be downloaded from `[CAserverroot]/bi/js/dashboard-analytics/lib/@waca/vida/sdk/customvis.tgz`. Once downloaded, you can install the command-line tools using `npm install -g customvis.tgz` in the folder where you downloaded the file. More information can be found in [the documentation](https://www.ibm.com/support/knowledgecenter/en/SSEP7J_11.1.0/com.ibm.swg.ba.cognos.dg_custom_vis.doc/ca_customviz_tutstepbystep1.html).

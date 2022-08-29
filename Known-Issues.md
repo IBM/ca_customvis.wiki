@@ -24,4 +24,4 @@ loadPromise.then( () => google.charts.load( "current", { packages: [ "corechart"
 loadPromise.then( () => google.charts.setOnLoadCallback( () => this._chart = new google.visualization.BarChart( _node ) ) );
 ```
 
-Check out full example on [Google Bar sample](https://github.com/IBM/ca_customvis/blob/google-customvis-update/code-samples/11.2.3/googlebar/)
+Check out full example on [Google Bar sample](https://github.com/IBM/ca_customvis/code-samples/11.2.3/googlebar/)

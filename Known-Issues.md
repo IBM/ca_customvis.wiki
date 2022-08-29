@@ -4,7 +4,7 @@
 
 1. Overflowing elements or missing tooltip wrapper like shown in an image below:
 
-**IMAGE PLACEHOLDER**
+![](https://github.com/IBM/ca_customvis/blob/master/code-samples/11.2.3/googlebar/google-charts-issues-sample.png)
 
 2. Console error saying `Unsafe attempt to load URL about:blank(...) from frame with url (...). Domains, protocols and ports must match.`
 

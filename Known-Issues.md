@@ -10,7 +10,7 @@
 
 ### Solution:
 
-Use custom `loadGoogleCharts()` function from [google-vizbundle-util](https://github.com/IBM/ca_customvis/blob/google-customvis-update/code-samples/11.2.3/googlebar/google-vizbundle-utils.tgz), instead of using official google charts loader from "https://www.gstatic.com/charts/loader.js".
+Use custom `loadGoogleCharts()` function from [google-vizbundle-util](https://github.com/IBM/ca_customvis/blob/master/code-samples/11.2.3/googlebar/google-vizbundle-utils.tgz), instead of using official google charts loader from "https://www.gstatic.com/charts/loader.js".
 
 **Sample usage:**
 
